@@ -7,7 +7,7 @@ public class Test {
         String str1= "Second Project";
 
         System.out.println("str");
-        System.out.println("Str1");
+        System.out.println("Str3");
 
     }
 }
